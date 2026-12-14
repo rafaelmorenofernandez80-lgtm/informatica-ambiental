@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Reparación para alargar la vida de un dispositivo</title>
+  <desc id="desc">Un portátil abierto junto a una llave inglesa y una planta.</desc>
+  <rect width="900" height="300" rx="24" fill="#f3f1e7"/>
+  <rect x="151" y="73" width="230" height="143" rx="13" fill="#4b6170"/>
+  <rect x="164" y="86" width="204" height="114" rx="5" fill="#dcefe1"/>
+  <path d="M127 225h278l-20 20H148z" fill="#344b57"/>
+  <path d="M218 140h99m-99 24h63" stroke="#7ab38a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="613" cy="147" r="66" fill="#d5e7d4"/>
+  <path d="M605 93a27 27 0 0 0 35 35l-50 50-27-27 50-50a27 27 0 0 0-8-8z" fill="#618571"/>
+  <path d="M667 207c0-25 13-42 34-51-1 21-12 36-34 51zm-2 0c-4-18-15-29-31-34 0 15 11 27 31 34z" fill="#389268"/>
+  <path d="M664 208v-24" stroke="#27664a" stroke-width="5" stroke-linecap="round"/>
+  <text x="450" y="276" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#3e5a4a">Reparar y actualizar antes de sustituir</text>
+</svg>

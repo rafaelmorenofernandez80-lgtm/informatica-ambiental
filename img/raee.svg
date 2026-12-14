@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Residuos informáticos y recuperación de materiales</title>
+  <desc id="desc">Un circuito electrónico rodeado por flechas de reciclaje.</desc>
+  <rect width="900" height="300" rx="24" fill="#edf4e9"/>
+  <path d="M125 83h190v134H125z" rx="15" fill="#4a8062"/>
+  <rect x="162" y="111" width="116" height="78" rx="10" fill="#dcebd8"/>
+  <rect x="194" y="130" width="52" height="40" rx="6" fill="#75a47f"/>
+  <path d="M178 101v-17m34 17V84m34 17V84m-68 116v17m34-17v17m34-17v17M145 128h17m-17 35h17m116-35h17m-17 35h17" stroke="#dcebd8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M469 88l21 13-20 13m-33-4a56 56 0 0 1 97-25M555 154l-21 13 20 13m33-4a56 56 0 0 1-97 25M500 223l-1-25 23 10m-43-5a56 56 0 0 1-1-109" fill="none" stroke="#389268" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M710 86h82l-9 135h-64z" fill="#b9d7c0"/>
+  <path d="M699 85h104m-70-17h36m-59 58h61m-64 44h66" stroke="#4a8062" stroke-width="9" stroke-linecap="round"/>
+  <path d="M742 192l10-17 10 17m-10-17v34" fill="none" stroke="#4a8062" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="450" y="270" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#355b49">Recoger correctamente permite recuperar recursos</text>
+</svg>

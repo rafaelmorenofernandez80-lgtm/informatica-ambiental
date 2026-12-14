@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Puesto informático con medidas preventivas</title>
+  <desc id="desc">Una persona trabaja ante una pantalla con postura neutra y un símbolo de seguridad.</desc>
+  <rect width="900" height="300" rx="24" fill="#edf3f7"/>
+  <rect x="498" y="64" width="188" height="126" rx="12" fill="#486777"/>
+  <rect x="512" y="78" width="160" height="98" rx="5" fill="#d9edf0"/>
+  <path d="M592 191v24m-31 0h62" stroke="#486777" stroke-width="9" stroke-linecap="round"/>
+  <path d="M266 219h459" stroke="#795d49" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="392" cy="100" r="26" fill="#e5b58d"/>
+  <path d="M368 128h49l25 61h-84z" fill="#6289a0"/>
+  <path d="M405 151l48 16 24-19" fill="none" stroke="#e5b58d" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M388 187l-12 33m31-32 19 33" stroke="#344d5a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M128 87l44-18 44 18v41c0 39-25 65-44 75-19-10-44-36-44-75z" fill="#b9dec5"/>
+  <path d="M152 128l14 14 29-34" fill="none" stroke="#38825d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="450" y="276" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#365568">Ergonomía, pausas y trabajo seguro</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Prácticas de informática ecológica</title>
+  <desc id="desc">Un ordenador eficiente, una hoja y un símbolo de energía limpia.</desc>
+  <rect width="900" height="300" rx="24" fill="#eaf5ee"/>
+  <rect x="122" y="79" width="212" height="134" rx="12" fill="#45675a"/>
+  <rect x="136" y="93" width="184" height="105" rx="6" fill="#d5eedc"/>
+  <path d="M208 214v22m-34 0h68" stroke="#45675a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M220 173c-1-37 18-61 57-68-2 35-21 59-57 68zm-4 4c-20-24-43-29-71-17 19 24 42 30 71 17z" fill="#389268"/>
+  <path d="M214 177v-32" stroke="#27664a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="604" cy="148" r="88" fill="#cde9d4"/>
+  <path d="M604 76l20 53 56 3-44 34 15 54-47-31-47 31 15-54-44-34 56-3z" fill="#e4b74f"/>
+  <path d="M745 211h45l-22-68z" fill="#669c78"/>
+  <path d="M767 143v-34m0 43-21-19m21 19 21-19" stroke="#669c78" stroke-width="8" stroke-linecap="round"/>
+  <text x="450" y="276" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#355b49">Eficiencia, mantenimiento y reutilización</text>
+</svg>
